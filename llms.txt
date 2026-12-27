@@ -1,0 +1,14 @@
+# RecorderRadar
+
+> RecorderRadarは、株式会社HDNが運営するAIボイスレコーダーの比較メディアです。録音した音声をAIが文字起こし・要約するデバイスについて、本体価格だけでなく、無料で使える文字起こしの分数と有料プランの月額をセットで比較します。価格と仕様は各メーカーの公式ページで確かめ、確認日を表示します。公式に読み取れなかった項目は推測で埋めず「公式未確認」と表示します。編集部が実機を使っていない製品については、使用感や文字起こしの正確さといった体験談は書きません。広告の提携や報酬額によって、掲載順位や診断結果を変えることはありません。
+
+## 比較
+
+- [AIボイスレコーダー比較](https://recorder.hdnjapan.com/recorders/): Plaud Note、Plaud NotePin S、Plaud NotePin、Notta Memo、Comu Note Pro、Rimo Recorder、AutoMemo S、Notta（サービス型）の8件を、本体価格・無料の文字起こし枠・有料プラン・録音形態・通話録音の可否・対応言語で比較。用途に答えると候補が絞られる診断付き。数字は2026-12-27に各メーカー公式ページで確認。
+
+## 運営・方針
+
+- [運営者情報](https://recorder.hdnjapan.com/about/): 運営会社は株式会社HDN。姉妹メディアは事業者のお金の比較メディアFinancialRadarと、転職エージェント比較のCareerRadar。
+- [評価方法・ランキングの根拠](https://recorder.hdnjapan.com/method/): 順位と診断結果は公式に確認できた条件だけで決め、提携や報酬額は使わないこと、実機未使用の製品は使用感を書かないことを明記。
+- [情報源ポリシー](https://recorder.hdnjapan.com/source-policy/): 出典はメーカー公式ページのみとし、確認日を付ける運用と訂正方針を説明。
+- [録音するときの注意](https://recorder.hdnjapan.com/caution/): 相手への告知と同意、社内ルールや秘密保持との関係、電話録音と文字起こし結果の確認に関する一般的な注意点。
