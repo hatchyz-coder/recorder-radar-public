@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="カード型レコーダーのイラスト">
+  <rect x="1" y="1" width="94" height="70" rx="8" fill="#f3f5f8"/>
+  <rect x="14" y="24" width="56" height="34" rx="5" fill="#1c2534" transform="rotate(-8 42 41)"/>
+  <circle cx="58" cy="34" r="6.5" fill="none" stroke="#ffffff" stroke-width="2" transform="rotate(-8 42 41)"/>
+  <circle cx="24" cy="30" r="2.4" fill="#d64545" transform="rotate(-8 42 41)"/>
+  <path d="M76 22a10 10 0 0 1 0 14" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M81 17a16 16 0 0 1 0 24" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+</svg>

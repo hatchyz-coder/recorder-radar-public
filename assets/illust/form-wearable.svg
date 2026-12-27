@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="ウェアラブル型レコーダーのイラスト">
+  <rect x="1" y="1" width="94" height="70" rx="8" fill="#f3f5f8"/>
+  <path d="M30 8v14" stroke="#5c6779" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="20" width="12" height="10" rx="3" fill="#5c6779"/>
+  <circle cx="46" cy="42" r="17" fill="#1c2534"/>
+  <circle cx="46" cy="42" r="10.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="46" cy="31.5" r="2.2" fill="#d64545"/>
+  <path d="M70 30a13 13 0 0 1 0 16" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M75 25a19 19 0 0 1 0 26" fill="none" stroke="#0f4c81" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+</svg>

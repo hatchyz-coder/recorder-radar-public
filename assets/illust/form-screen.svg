@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-label="画面つき専用端末のイラスト">
+  <rect x="1" y="1" width="94" height="70" rx="8" fill="#f3f5f8"/>
+  <rect x="28" y="10" width="40" height="52" rx="6" fill="#1c2534"/>
+  <rect x="33" y="16" width="30" height="34" rx="3" fill="#ffffff"/>
+  <rect x="37" y="21" width="22" height="3.4" rx="1.7" fill="#0f4c81"/>
+  <rect x="37" y="28" width="22" height="3" rx="1.5" fill="#d8dde6"/>
+  <rect x="37" y="34" width="17" height="3" rx="1.5" fill="#d8dde6"/>
+  <rect x="37" y="40" width="20" height="3" rx="1.5" fill="#d8dde6"/>
+  <circle cx="42" cy="55" r="2.4" fill="#d64545"/>
+  <circle cx="55" cy="55" r="2.4" fill="#ffffff"/>
+</svg>

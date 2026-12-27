@@ -36,6 +36,8 @@
     out.sort(function (a, b) { return (a.unknowns.length ? 1 : 0) - (b.unknowns.length ? 1 : 0); });
     return out;
   }
+  var FORM_ILLUST = { card: "form-card.svg", wearable: "form-wearable.svg", screen: "form-screen.svg", app: "form-app.svg" };
+  var FORM_ALT = { card: "カード型のイラスト", wearable: "ウェアラブル型のイラスト", screen: "画面つき端末のイラスト", app: "アプリ型のイラスト" };
   window.RecorderFinderCore = { check: check, evaluate: evaluate, filterItems: filterItems };
   if (typeof document === "undefined") return;
   var DATA = window.FINDER_DATA;
@@ -96,6 +98,14 @@
       grid.textContent = "";
       results.forEach(function (r) {
         var card = el("div", "finder-card");
+        var formKey = (r.item.attrs || {}).form;
+        if (formKey && FORM_ILLUST[formKey]) {
+          var thumb = el("img", "finder-thumb");
+          thumb.src = "/assets/illust/" + FORM_ILLUST[formKey];
+          thumb.alt = FORM_ALT[formKey] || "";
+          thumb.width = 96; thumb.height = 72;
+          card.appendChild(thumb);
+        }
         var name = el("h3", "finder-card-name");
         var a = el("a", null, r.item.name); a.href = r.item.url; a.target = "_blank"; a.rel = "noopener";
         name.appendChild(a); card.appendChild(name);
