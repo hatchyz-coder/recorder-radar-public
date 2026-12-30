@@ -107,7 +107,7 @@
           card.appendChild(thumb);
         }
         var name = el("h3", "finder-card-name");
-        var a = el("a", null, r.item.name); a.href = r.item.url; a.target = "_blank"; a.rel = "noopener";
+        var a = el("a", null, r.item.name); a.href = r.item.url; a.target = "_blank"; a.rel = r.item.aff ? "sponsored nofollow noopener" : "noopener";
         name.appendChild(a); card.appendChild(name);
         var tags = el("div", "finder-tags");
         (r.item.tags || []).forEach(function (t) { tags.appendChild(el("span", "finder-tag", t)); });
@@ -119,7 +119,7 @@
           card.appendChild(uw);
         }
         var off = el("p", "finder-official");
-        var oa = el("a", null, "公式ページで最新条件を見る →"); oa.href = r.item.url; oa.target = "_blank"; oa.rel = "noopener";
+        var oa = el("a", null, "公式ページで最新条件を見る →"); oa.href = r.item.url; oa.target = "_blank"; oa.rel = r.item.aff ? "sponsored nofollow noopener" : "noopener";
         off.appendChild(oa); card.appendChild(off);
         grid.appendChild(card);
       });

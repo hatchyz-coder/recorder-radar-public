@@ -4,7 +4,8 @@ window.FINDER_DATA = {
    {
     "id": "plaud-note",
     "name": "Plaud Note",
-    "url": "https://jp.plaud.ai/products/plaud-note-ai-voice-recorder",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ328+5OT76Y+5J4W+5YZ76",
+    "aff": true,
     "tags": [
      "カード型",
      "通話録音対応",
@@ -23,7 +24,8 @@ window.FINDER_DATA = {
    {
     "id": "plaud-notepin-s",
     "name": "Plaud NotePin S",
-    "url": "https://jp.plaud.ai/products/plaud-notepin-s",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ328+5OT76Y+5J4W+5YRHE",
+    "aff": true,
     "tags": [
      "ウェアラブル",
      "対面専用",
@@ -118,7 +120,8 @@ window.FINDER_DATA = {
    {
     "id": "automemo-s",
     "name": "AutoMemo S（オートメモ S）",
-    "url": "https://www.sourcenext.com/pt/sale/2024/06/E3-01801/",
+    "url": "https://px.a8.net/svt/ejp?a8mat=4BJ328+5URJ8Q+46SM+6HU7M",
+    "aff": true,
     "tags": [
      "画面つき専用端末",
      "無料 月1時間",
